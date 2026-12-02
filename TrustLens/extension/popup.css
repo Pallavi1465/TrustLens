@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; background: #f4f5f9; color: #1f2430; }
+.mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+.window { display: flex; flex-direction: column; gap: 12px; padding: 0 14px 14px; background: linear-gradient(180deg, #f6f2ff 0%, #ffffff 40%); min-height: 100vh; }
+.titlebar { display: flex; align-items: center; gap: 10px; margin: 0 -14px; padding: 9px 14px; border-bottom: 1px solid #e6e8ee; color: #6b7280; background: #ffffff; font-size: 11px; }
+.lights { display: inline-flex; gap: 6px; }
+.lights i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f57; }
+.lights i:nth-child(2) { background: #febc2e; } .lights i:nth-child(3) { background: #28c840; }
+.head { display: flex; align-items: center; gap: 10px; }
+.logo { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, #8b5cf6, #ec4899); box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3); }
+.brand { font-weight: 800; font-size: 18px; letter-spacing: 0.02em; }
+.tag { font-size: 10.5px; color: #6b7280; }
+.box { background: #f6f7fa; border: 1px solid #e6e8ee; border-top: 3px solid #8b5cf6; border-radius: 10px; padding: 10px 12px; }
+.label { font-size: 10px; color: #6b7280; margin-bottom: 4px; letter-spacing: 0.08em; }
+.url { font-size: 12px; word-break: break-all; max-height: 50px; overflow: hidden; color: #12a150; font-weight: 600; }
+.btn { width: 100%; border: 0; border-radius: 9px; padding: 11px; font-weight: 700; font-size: 13.5px; cursor: pointer; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.primary { background: linear-gradient(90deg, #8b5cf6, #ec4899); color: #fff; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.28); }
+.secondary { background: #ffffff; color: #6d28d9; border: 1px solid #d7dae3; }
+.secondary:hover { border-color: #8b5cf6; }
+.status { font-size: 12.5px; padding: 10px 12px; border-radius: 9px; }
+.status.info { background: rgba(37, 99, 235, 0.08); color: #1d4ed8; border: 1px solid rgba(37, 99, 235, 0.25); }
+.status.error { background: rgba(239, 68, 68, 0.08); color: #b42318; border: 1px solid rgba(239, 68, 68, 0.35); }
+.hidden { display: none !important; }
+.result { border: 1px solid #e6e8ee; border-radius: 12px; background: #ffffff; box-shadow: 0 4px 14px rgba(16, 24, 40, 0.07); overflow: hidden; }
+.result-head { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #e6e8ee; background: #ffffff; }
+.result-icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; border: 1px solid currentColor; color: #6b7280; background: #f6f7fa; }
+.score { font-size: 26px; font-weight: 800; line-height: 1; }
+.category { font-size: 11px; letter-spacing: 0.14em; margin-top: 3px; }
+.ring { margin-left: auto; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 10px; color: #6b7280; background: conic-gradient(var(--c, #8b5cf6) calc(var(--p, 0) * 1%), #eceef3 0); position: relative; }
+.ring::before { content: ''; position: absolute; inset: 5px; border-radius: 50%; background: #ffffff; }
+.ring span { position: relative; }
+.low { --c: #12a150; color: #12a150; } .medium { --c: #f59e0b; color: #f59e0b; } .high { --c: #ef4444; color: #ef4444; }
+.issues { margin: 0; padding: 12px 14px; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; max-height: 230px; overflow-y: auto; }
+.issues li { padding-left: 16px; position: relative; color: #3b4252; }
+.issues li::before { content: ''; position: absolute; left: 0; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: #9ca3af; }
+.issues li.fail::before { background: #ef4444; }
+.issues li.warn::before { background: #f59e0b; }
+.issues li.pass::before, .issues li.ok::before { background: #12a150; }
+.issues li.info::before { background: #3b82f6; }
+.note { margin: 0; font-size: 10.5px; color: #6b7280; text-align: center; }
+.toggle { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #3b4252; cursor: pointer; }
+.toggle input { accent-color: #8b5cf6; width: 15px; height: 15px; margin: 0; }
+.tip { margin: 0; font-size: 11px; color: #6b7280; background: #f6f2ff; border: 1px solid #e9e1fd; border-radius: 8px; padding: 8px 10px; }

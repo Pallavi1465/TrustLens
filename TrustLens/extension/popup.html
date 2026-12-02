@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>TrustLens</title>
+  </head>
+  <body>
+    <div class="window">
+      <div class="titlebar">
+        <span class="lights"><i></i><i></i><i></i></span>
+        <span class="mono">trustlens · link forensics</span>
+      </div>
+
+      <header class="head">
+        <span class="logo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="m9 12 2 2 4-4" /></svg>
+        </span>
+        <div>
+          <div class="brand">TrustLens</div>
+          <div class="tag mono">Website risk checker</div>
+        </div>
+      </header>
+
+      <section class="box">
+        <div class="label mono">CURRENT WEBSITE</div>
+        <div id="current-url" class="url mono">Loading…</div>
+      </section>
+
+      <button id="analyze-btn" class="btn primary" disabled>Analyze Website</button>
+
+      <div id="status" class="status hidden"></div>
+
+      <section id="result" class="result hidden">
+        <div class="result-head">
+          <span id="result-icon" class="result-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+          </span>
+          <div>
+            <div id="score" class="score mono">0</div>
+            <div id="category" class="category mono">-</div>
+          </div>
+          <div id="score-ring" class="ring"><span class="mono">/100</span></div>
+        </div>
+        <ul id="issues" class="issues"></ul>
+      </section>
+
+      <button id="open-dashboard" class="btn secondary">Open full TrustLens report</button>
+      <label class="toggle"><input type="checkbox" id="auto-check" checked /> Show score badge on every site automatically</label>
+      <p class="tip">Tip: right-click any link and choose <b>Check link with TrustLens</b> to check it before opening.</p>
+      <p class="note">Risk score: 0 = low, 100 = high. Indicator-based guidance only, not a guarantee of safety.</p>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

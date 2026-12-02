@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "TrustLens – Website Risk Checker",
+  "version": "1.1.0",
+  "description": "Check website security risk with TrustLens: score badge on every site and right-click link checking.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Analyze this website with TrustLens",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["activeTab", "tabs", "contextMenus", "storage"],
+  "host_permissions": ["http://localhost:5050/*"]
+}
